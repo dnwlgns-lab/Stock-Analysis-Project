@@ -199,4 +199,4 @@ python main.py
 ---
 
 # github URL
-- 
+- https://github.com/dnwlgns-lab/Stock-Analysis-Project
